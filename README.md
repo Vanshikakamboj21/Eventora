@@ -207,7 +207,7 @@ Eventora is deployed using Render.
 
 **Live Links:**
 
-- Frontend: https://YOUR-FRONTEND-URL
+- Frontend: https://eventora-frontend-00bs.onrender.com
 - Backend: https://eventora-backend-o1y8.onrender.com
 
 ## 🔮 Future Enhancements
